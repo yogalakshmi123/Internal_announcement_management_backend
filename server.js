@@ -14,7 +14,7 @@ app.use(cors())
 const JWT_SECRET = 'ajit7680knskjxh'
 
 
-mongoose.connect('mongodb://localhost:27017/company')
+mongoose.connect('mongodb+srv://y96997306_db_user:wjrEcBa2aPfnxRJ3@cluster0.6cmxif3.mongodb.net/?appName=Cluster0')
 .then(() => console.log('MongoDB Connected'))
 .catch((err) => console.log('MongoDB Connection Error:', err))
 
